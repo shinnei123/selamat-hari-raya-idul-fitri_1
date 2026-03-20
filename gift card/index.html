@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Hari Raya Idul Fitri cintaku</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">🌙 Eid Mubarak ✨</div>
+
+      <h1 class="title">
+        Selamat Hari Raya <br />
+        <span>Idul Fitri</span>
+      </h1>
+
+      <p class="subtitle">
+        Taqabbalallahu minna wa minkum, shiyamana wa shiyamakum 💚
+      </p>
+
+      <button id="openMessage" class="btn">buka pesan ini cinta💚</button>
+    </section>
+
+    <section class="card-section">
+      <div class="card">
+        <div class="ornament top-left"></div>
+        <div class="ornament top-right"></div>
+
+        <div class="moon">🌙</div>
+        <h2>Untuk Sayangku wulan</h2>
+        <p class="short-text">
+          Di hari yang suci ini, ada pesan tulus yang ingin aku sampaikan untukmu.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="messageBox" class="popup">
+    <div class="popup-content">
+      <button id="closeMessage" class="close-btn">&times;</button>
+
+      <div class="popup-header">
+        <h2> Pesan Idul Fitri</h2>
+        <p>Untuk sayangku</p>
+      </div>
+
+      <div class="message-text">
+        <p><strong>Selamat Hari Raya Idul Fitri, sayang.</strong><br>
+        Taqabbalallahu minna wa minkum, shiyamana wa shiyamakum.</p>
+
+        <p>
+          Di hari yang suci dan penuh berkah ini, aku ingin mengucapkan selamat Hari Raya Idul Fitri untukmu,
+          orang yang sangat berarti di hatiku. Bersamaan dengan datangnya hari kemenangan ini, aku juga ingin
+          memohon maaf dengan sepenuh hati atas segala salah dan khilafku kepadamu, baik yang mungkin aku sengaja
+          maupun yang tidak aku sadari. Maaf jika selama ini ada kata-kataku yang kurang baik, ucapan yang
+          menyinggung perasaanmu, sikapku yang membuatmu kecewa, atau perbuatanku yang tanpa sengaja melukai
+          hatimu. Aku sadar, sebagai manusia aku masih jauh dari sempurna, dan mungkin dalam perjalanan kita ada
+          banyak hal yang belum bisa aku lakukan dengan sebaik-baiknya.
+        </p>
+
+        <p>
+          Di momen yang penuh ampunan ini, aku ingin membersihkan hati dan memperbaiki semuanya dengan tulus.
+          Aku tidak ingin membawa luka, kecewa, atau kesalahpahaman terus tinggal di antara kita. Karena itu,
+          aku memohon maaf lahir dan batin, semoga kamu berkenan membuka pintu maaf untukku. Terima kasih karena
+          selama ini kamu sudah begitu sabar, begitu tulus, dan tetap ada meski mungkin aku masih sering punya
+          banyak kekurangan.
+        </p>
+
+        <p>
+          Semoga Idul Fitri ini membawa ketenangan dalam hatimu, kebahagiaan dalam harimu, dan keberkahan dalam
+          setiap langkahmu. Semoga Allah selalu menjaga kamu, melindungi kamu, memudahkan segala urusanmu, dan
+          menghadirkan banyak hal baik dalam hidupmu. Aku juga berharap semoga hubungan kita selalu diberikan
+          kebaikan, kelembutan hati, dan kesempatan untuk terus saling memahami, saling memperbaiki, dan saling
+          menjaga.
+        </p>
+
+        <p class="love-line">
+          Sekali lagi, selamat Hari Raya Idul Fitri, sayangku. Mohon maaf lahir dan batin.
+          Semoga hati kita kembali bersih, dan semoga kebersamaan kita selalu dipenuhi cinta,
+          keikhlasan, dan doa-doa baik. 💚
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const openBtn = document.getElementById("openMessage");
+    const closeBtn = document.getElementById("closeMessage");
+    const messageBox = document.getElementById("messageBox");
+
+    openBtn.addEventListener("click", () => {
+      messageBox.classList.add("show");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      messageBox.classList.remove("show");
+    });
+
+    window.addEventListener("click", (e) => {
+      if (e.target === messageBox) {
+        messageBox.classList.remove("show");
+      }
+    });
+  </script>
+</body>
+</html>
